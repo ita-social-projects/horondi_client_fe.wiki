@@ -6,6 +6,9 @@ Also application supports live chat for direct communication between customer an
 The project is created by the stack of technologies: •JavaScript, •React, •Redux, •Redux-saga, •Material UI, •Node.js, •Nodemon, •ApolloClient,•Mongoose, •JWT, •ApolloServer, •MongoDB, •Passport
 
 The source code of a project is available here:
+  
    •Admin app:             https://github.com/horondi/horondi_admin
+   
    •Client-side(frontend): https://github.com/horondi/horondi_client_fe
+   
    •Client-side(backend):  https://github.com/horondi/horondi_client_be
