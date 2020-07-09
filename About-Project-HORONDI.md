@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/1HwXVWTGLad72K3B0wUIxc19QpLDLBLEB/view?usp=sharing H)
+![Image alt](https://drive.google.com/file/d/1HwXVWTGLad72K3B0wUIxc19QpLDLBLEB/view?usp=sharing)
 HORONDI is an e-commerce project that provides handmade backpacks, bags, purses and other accessories. Every product can be unique and performed by hand according to customer’s taste.
 Customer can add products to wish-list or cart and then create an order. If user is registered, after login user can keep history of orders, leave comments and evaluate products. Products are assigned to different categories.
 The admin part of the application designed for managers of the project to maintain orders, products, and user accounts.
