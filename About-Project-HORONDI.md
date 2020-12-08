@@ -7,8 +7,8 @@ The project is created by the stack of technologies: •JavaScript, •React, �
 
 The source code of a project is available here:
   
-   •Admin app:             https://github.com/horondi/horondi_admin
+   •Admin app:             https://github.com/ita-social-projects/horondi_admin
    
-   •Client-side(frontend): https://github.com/horondi/horondi_client_fe
+   •Client-side(frontend): https://github.com/ita-social-projects/horondi_client_fe
    
-   •Client-side(backend):  https://github.com/horondi/horondi_client_be
+   •Client-side(backend):  https://github.com/ita-social-projects/horondi_client_be
