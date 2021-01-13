@@ -1,5 +1,6 @@
 # Welcome to the horondi_client_fe wiki!
 ***
+## It is our guide how to start the project:
 ## Step 1: Clone repository
 * `git clone` https://github.com/ita-social-projects/horondi_client_fe.git
 * `git checkout development` (checkout to development branch)
