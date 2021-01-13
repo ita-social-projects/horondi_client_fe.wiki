@@ -23,3 +23,8 @@
 > 4. Fill “Project name” and push “Create” button
 > 5. Goto OAuth setting page “OAuth consent screen”
 > 6. Create new OAuth in your new project
+> 7. In the next `Edit app registration` screen, fill requirement fields
+> 8. At the next `Scopes` stage just push `SAVE AND CONTINUE` button
+> 9. Add next `Test users` stage add users, that allows to login to app.
+> 10. Push button  `+ ADD USERS`  and fill emails that allows to login to the app.
+> 11. Copy `Your Client ID` value and paste it to `.env` file as value of `REACT_APP_GOOGLE_CLIENT_ID`
