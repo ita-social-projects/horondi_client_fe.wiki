@@ -13,8 +13,7 @@
 > 1. `REACT_APP_GOOGLE_CLIENT_ID`=Pass here your own google API key!
 ## Step 4: Run project
 * `npm start` (run in terminal to run our project)**
-***
-**-_make sure your database is up and running_
+
 ***
 ### **How to get REACT_APP_GOOGLE_CLIENT_ID:
 > 1. Sign-in to google developers console [website](https://console.developers.google.com/)
