@@ -9,13 +9,13 @@
 * `npm install` (run in terminal to install all dependencies)
 ## Step 3: Setup environment
 * create `.env` file in the root of `horondi-client-fe` folder and paste in it the whole content from `.env.example` file.
-* Change next values in “.env” file**:
+* Change next values in “.env” file:
 > 1. `REACT_APP_GOOGLE_CLIENT_ID`=Pass here your own google API key!
 ## Step 4: Run project
 * `npm start` (run in terminal to run our project)**
 
 ***
-### **How to get REACT_APP_GOOGLE_CLIENT_ID:
+### How to get REACT_APP_GOOGLE_CLIENT_ID*:
 > 1. Sign-in to Google developers console [website](https://console.developers.google.com/)
 > 2. Push `Select a project` button and than `NEW PROJECT` button 
 > 3. Fill `Project name` and push `Create` button
@@ -33,3 +33,5 @@
 > > * http://localhost:5000
 > * Then push the “Create” button
 > 12. At the next pop-up window copy `Your Client ID` value and paste it to `.env` file as value of `REACT_APP_GOOGLE_CLIENT_ID`
+***
+## *-Here you can find our [video guide](https://youtu.be/3gxUp1qXaBw?t=270) about `REACT_APP_GOOGLE_CLIENT_ID`
