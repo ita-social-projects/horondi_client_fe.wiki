@@ -34,4 +34,4 @@
 > * Then push the `Create` button
 > 12. At the next pop-up window copy `Your Client ID` value and paste it to `.env` file as value of `REACT_APP_GOOGLE_CLIENT_ID`
 ***
-## *-Here you can find our [video guide](https://youtu.be/3gxUp1qXaBw?t=270) about how to launch local environment and get `REACT_APP_GOOGLE_CLIENT_ID`
+## *-Here you can find our [video guide](https://www.youtube.com/watch?v=3gxUp1qXaBw&t=262s) about how to get `REACT_APP_GOOGLE_CLIENT_ID` and launch local environment
