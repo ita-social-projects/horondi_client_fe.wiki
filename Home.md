@@ -26,7 +26,7 @@
 > 8. At the next `Test users` stage add users, that allow them to log-in to the app. Push the `+ ADD USERS` button and fill emails that will be used to login into the app.
 > 9. Next stage - `Summary` stage, now just push the `BACK TO DASHBOARD` button
 > 10. The next step will be creating our OAuth client ID. Go to the `Credentials` menu, push the `CREATE CREDENTIALS` button, and select `OAuth client ID` in the dropdown menu
-> 11. Choose `Web application` item in `Application type` menu fill `Name` field and add next URIs to your` Authorised JavaScript origins` and same URIs to `Authorized redirect URIs`:
+> 11. Choose `Web application` item in `Application type` menu fill `Name` field and add next URIs to your `Authorised JavaScript origins` and same URIs to `Authorized redirect URIs`:
 > > * http://localhost 
 > > * http://localhost:3000
 > > * http://localhost:3001
